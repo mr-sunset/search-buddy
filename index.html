@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <title>Search Buddy</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+        <link rel="icon" href="favicon.png" type="image/png">
+    </head>
+
+    <body>
+        <h1>🔍</h1>
+        <h1>Search Buddy</h1>
+        <p>What can I help you find?</p>
+
+        <form id="search-input-group">
+            <label for="scope-select">Search</label>
+            <select id="scope-select" class="input-group__select">
+                <option value="google">Google</option>
+                <option value="amazon">Amazon</option>
+                <option value="youtube">YouTube</option>
+                <option value="wikipedia">Wikipedia</option>
+                <option value="reddit">Reddit</option>
+                <option value="ebay">eBay</option>
+            </select>
+        
+            <label for="search-input">for</label>
+            <input id="search-input" type="search" class="input-group__input" placeholder="something cool..."> <br> <br>
+            <button type="submit" id="search-button">Search</button>
+        </form>
+
+        <script src="script.js"></script>
+    </body>
+</html>
