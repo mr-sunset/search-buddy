@@ -54,6 +54,9 @@ p {
     border-radius: 8px;
     border: 1px solid gray;
     cursor: pointer;
+
+    user-select: none;
+    touch-action: manipulation;
 }
 
 #search-button {
@@ -63,6 +66,10 @@ p {
     border-radius: 8px;
     border: 1px solid gray;
     cursor: pointer;
+
+    user-select: none;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
     
     transition: all 0.12s ease;
 }

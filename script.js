@@ -1,6 +1,7 @@
 document.addEventListener('DOMContentLoaded', () => {
     const scopeSelect = document.getElementById('scope-select');
     const searchInput = document.getElementById('search-input');
+    const searchButton = document.getElementById('search-button');
 
     // The URLs websites use to search
     const searchEngines = {
@@ -18,7 +19,12 @@ document.addEventListener('DOMContentLoaded', () => {
             event.preventDefault();
             search();
         }
-    })
+    });
+
+    searchButton.addEventListener('click', (event) => {
+        event.preventDefault();
+        search();
+    });
 
     function search() {
         const query = searchInput.value.trim();
